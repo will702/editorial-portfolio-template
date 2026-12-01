@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" fill="none">
+  <rect width="1200" height="750" fill="#f8f5ef"/>
+  <defs>
+    <pattern id="dots" width="32" height="32" patternUnits="userSpaceOnUse">
+      <circle cx="16" cy="16" r="1.5" fill="#b5a6b0"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="750" fill="url(#dots)"/>
+  <rect x="96" y="108" width="420" height="248" rx="16" fill="#fffdf9" stroke="#284b8c" stroke-width="2.5"/>
+  <text x="128" y="160" font-family="Georgia, serif" font-size="26" fill="#241e23">CRDT Sync Architecture</text>
+  <text x="128" y="202" font-family="-apple-system, sans-serif" font-size="16" fill="#5e525d">• Plain Markdown on disk</text>
+  <text x="128" y="236" font-family="-apple-system, sans-serif" font-size="16" fill="#5e525d">• Conflict-free peer merges</text>
+  <text x="128" y="270" font-family="-apple-system, sans-serif" font-size="16" fill="#5e525d">• 60fps infinite spatial canvas</text>
+  <rect x="640" y="180" width="456" height="220" rx="16" fill="#fffdf9" stroke="#ded5d9" stroke-width="2"/>
+  <text x="672" y="232" font-family="Georgia, serif" font-size="26" fill="#241e23">Local-First Guarantees</text>
+  <text x="672" y="274" font-family="ui-monospace, monospace" font-size="15" fill="#284b8c">latency: 0ms (offline IndexedDB)</text>
+  <text x="672" y="308" font-family="ui-monospace, monospace" font-size="15" fill="#5e525d">sync: WebRTC + delta snapshots</text>
+  <path d="M516 232 C578 232, 578 288, 640 288" stroke="#284b8c" stroke-width="3" stroke-dasharray="8 6"/>
+  <rect x="280" y="452" width="540" height="180" rx="16" fill="#fffdf9" stroke="#ded5d9" stroke-width="2"/>
+  <text x="312" y="504" font-family="Georgia, serif" font-size="24" fill="#241e23">Canvas Notes</text>
+  <text x="312" y="544" font-family="-apple-system, sans-serif" font-size="16" fill="#5e525d">Spatial Markdown workspace for technical thinking and diagrams.</text>
+</svg>

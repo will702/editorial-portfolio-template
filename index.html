@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Alex Rivera — Systems &amp; Product Engineer</title>
+    <meta
+      name="description"
+      content="Minimalist editorial developer portfolio built with React, TypeScript, and Vite."
+    />
+    <meta property="og:title" content="Alex Rivera — Systems & Product Engineer" />
+    <meta
+      property="og:description"
+      content="Selected projects, engineering write-ups, awards, experience, and print-ready PDF portfolio."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="/portrait.svg" />
+    <script>
+      // Resolve theme before first paint — no flash of the wrong mode.
+      (function () {
+        try {
+          var stored = localStorage.getItem('portfolio-theme');
+          var dark =
+            stored === 'dark' ||
+            (stored !== 'light' &&
+              window.matchMedia('(prefers-color-scheme: dark)').matches);
+          document.documentElement.dataset.theme = dark ? 'dark' : 'light';
+        } catch (e) {
+          document.documentElement.dataset.theme = 'light';
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

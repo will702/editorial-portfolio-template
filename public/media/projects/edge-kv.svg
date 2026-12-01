@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" fill="none">
+  <rect width="1200" height="750" fill="#211d22"/>
+  <line x1="340" y1="320" x2="600" y2="210" stroke="#796b7a" stroke-width="3"/>
+  <line x1="860" y1="320" x2="600" y2="210" stroke="#796b7a" stroke-width="3"/>
+  <line x1="340" y1="320" x2="860" y2="320" stroke="#796b7a" stroke-width="3" stroke-dasharray="8 8"/>
+  <rect x="492" y="148" width="216" height="124" rx="16" fill="#2b252d" stroke="#f0b29b" stroke-width="3"/>
+  <text x="600" y="202" text-anchor="middle" font-family="ui-monospace, monospace" font-size="16" fill="#f0b29b">LEADER · TERM 42</text>
+  <text x="600" y="236" text-anchor="middle" font-family="Georgia, serif" font-size="24" fill="#f8f0e9">node-01</text>
+  <rect x="232" y="276" width="216" height="124" rx="16" fill="#2b252d" stroke="#493f49" stroke-width="2"/>
+  <text x="340" y="330" text-anchor="middle" font-family="ui-monospace, monospace" font-size="16" fill="#baadb9">FOLLOWER</text>
+  <text x="340" y="364" text-anchor="middle" font-family="Georgia, serif" font-size="24" fill="#f8f0e9">node-02</text>
+  <rect x="752" y="276" width="216" height="124" rx="16" fill="#2b252d" stroke="#493f49" stroke-width="2"/>
+  <text x="860" y="330" text-anchor="middle" font-family="ui-monospace, monospace" font-size="16" fill="#baadb9">FOLLOWER</text>
+  <text x="860" y="364" text-anchor="middle" font-family="Georgia, serif" font-size="24" fill="#f8f0e9">node-03</text>
+  <text x="600" y="540" text-anchor="middle" font-family="Georgia, serif" font-size="38" fill="#f8f0e9">EdgeKV</text>
+  <text x="600" y="584" text-anchor="middle" font-family="ui-monospace, monospace" font-size="17" fill="#d0c2cd">Embedded Raft key-value store · 2,400 LOC · 100% deterministic chaos tests</text>
+</svg>

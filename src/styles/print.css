@@ -1,0 +1,351 @@
+/* ---------------------------------------------------------------------------
+   Print portfolio (/print) — A4 pages exported to PDF.
+   Fixed light palette so the PDF never inherits dark mode.
+--------------------------------------------------------------------------- */
+
+@page {
+  size: A4;
+  margin: 14mm 15mm;
+}
+
+.pp {
+  --pp-ink: #1d1d1f;
+  --pp-muted: #6e6e73;
+  --pp-line: rgba(0, 0, 0, 0.1);
+  --pp-soft: #f5f5f7;
+  --pp-accent: #0071e3;
+
+  background: #ffffff;
+  color: var(--pp-ink);
+  font-family: var(--font-sans);
+  font-size: 10pt;
+  line-height: 1.45;
+  max-width: 180mm;
+  margin: 0 auto;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+
+.pp *,
+.pp *::before,
+.pp *::after {
+  animation: none !important;
+  transition: none !important;
+}
+
+.pp-page {
+  break-after: page;
+  padding: 0;
+}
+.pp-page:last-child {
+  break-after: auto;
+}
+
+/* Screen-only toolbar: back link, ready-made PDF, re-open the print dialog. */
+.pp-toolbar {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  padding: 10px 16px;
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: saturate(180%) blur(16px);
+  border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+  font-family: var(--font-sans);
+  font-size: 14px;
+}
+.pp-toolbar a {
+  color: #0071e3;
+  text-decoration: none;
+}
+.pp-toolbar-actions {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+.pp-toolbar button {
+  font: inherit;
+  color: #ffffff;
+  background: #0071e3;
+  border: 0;
+  border-radius: 980px;
+  padding: 7px 16px;
+  cursor: pointer;
+}
+.pp-toolbar button:disabled {
+  opacity: 0.5;
+  cursor: progress;
+}
+
+@media print {
+  .pp-toolbar {
+    display: none;
+  }
+}
+
+@media screen {
+  .pp {
+    padding: 24px 0 64px;
+  }
+  .pp-page {
+    padding: 14mm 15mm;
+    margin-bottom: 24px;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.06), 0 8px 24px rgba(0, 0, 0, 0.08);
+    min-height: 269mm;
+  }
+}
+
+.pp h1 {
+  font-size: 26pt;
+  letter-spacing: -0.02em;
+  line-height: 1.1;
+  margin: 0;
+}
+.pp h2 {
+  font-size: 20pt;
+  letter-spacing: -0.015em;
+  line-height: 1.15;
+  margin: 0 0 4pt;
+}
+.pp h3 {
+  font-size: 8.5pt;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--pp-muted);
+  margin: 14pt 0 6pt;
+}
+.pp p {
+  margin: 0 0 6pt;
+}
+.pp a {
+  color: var(--pp-accent);
+  text-decoration: none;
+}
+
+.pp-muted {
+  color: var(--pp-muted);
+  font-weight: 400;
+}
+.pp-small {
+  font-size: 8.5pt;
+  color: var(--pp-muted);
+}
+.pp-eyebrow {
+  font-size: 8.5pt;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--pp-accent);
+  font-weight: 600;
+}
+.pp-title {
+  font-size: 11.5pt;
+  font-weight: 500;
+  margin: 4pt 0 2pt !important;
+}
+.pp-tagline {
+  font-size: 12pt;
+  color: var(--pp-muted);
+}
+.pp-meta {
+  color: var(--pp-muted);
+}
+
+/* ---- Cover ---- */
+.pp-cover-head {
+  display: flex;
+  gap: 16pt;
+  align-items: center;
+}
+.pp-portrait {
+  width: 30mm;
+  height: 30mm;
+  border-radius: 50%;
+  object-fit: cover;
+}
+.pp-contact {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 6pt;
+  padding: 8pt 0;
+  margin: 12pt 0;
+  border-top: 1px solid var(--pp-line);
+  border-bottom: 1px solid var(--pp-line);
+}
+.pp-contact li {
+  display: flex;
+  flex-direction: column;
+  font-size: 9pt;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.pp-contact span {
+  font-size: 7.5pt;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--pp-muted);
+}
+.pp-summary p {
+  font-size: 10.5pt;
+}
+
+.pp-grid-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18pt;
+}
+.pp-item {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 6pt;
+  break-inside: avoid;
+}
+.pp-item p {
+  margin: 2pt 0 0;
+}
+.pp-exp {
+  margin-bottom: 10pt;
+}
+
+.pp-chips {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4pt;
+  padding: 0;
+  margin: 6pt 0 0;
+}
+.pp-chips li {
+  font-size: 8pt;
+  padding: 2pt 7pt;
+  border-radius: 999px;
+  background: var(--pp-soft);
+  border: 1px solid var(--pp-line);
+}
+
+.pp-toc {
+  padding-left: 14pt;
+  margin: 0;
+}
+.pp-toc li {
+  margin-bottom: 4pt;
+}
+
+/* ---- Project pages ---- */
+.pp-project-head {
+  margin-bottom: 10pt;
+}
+.pp-shots {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(0, 1fr));
+  gap: 8pt;
+  margin-bottom: 10pt;
+}
+.pp-shots figure {
+  margin: 0;
+  break-inside: avoid;
+}
+.pp-shots img {
+  width: 100%;
+  max-height: 120mm;
+  object-fit: contain;
+  object-position: top;
+  border-radius: 6pt;
+  border: 1px solid var(--pp-line);
+  background: var(--pp-soft);
+  display: block;
+}
+.pp-shots figcaption {
+  font-size: 7.5pt;
+  color: var(--pp-muted);
+  margin-top: 3pt;
+}
+.pp-story {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12pt;
+  break-inside: avoid;
+}
+.pp-story h3 {
+  margin-top: 0;
+}
+.pp-project-foot {
+  margin-top: 10pt;
+  padding-top: 8pt;
+  border-top: 1px solid var(--pp-line);
+}
+.pp-metrics {
+  list-style: none;
+  display: flex;
+  gap: 14pt;
+  padding: 0;
+  margin: 0 0 6pt;
+  font-weight: 600;
+}
+.pp-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4pt 14pt;
+  font-size: 8.5pt;
+}
+.pp-links strong {
+  color: var(--pp-ink);
+}
+
+/* ---- More projects ---- */
+.pp-more {
+  display: flex;
+  flex-direction: column;
+  gap: 10pt;
+  margin-top: 10pt;
+}
+.pp-card {
+  display: grid;
+  grid-template-columns: 48mm 1fr;
+  gap: 10pt;
+  break-inside: avoid;
+}
+.pp-card img {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  border-radius: 6pt;
+  border: 1px solid var(--pp-line);
+}
+.pp-card p {
+  margin: 2pt 0;
+  font-size: 9pt;
+}
+
+.pp-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.pp-list li {
+  margin-bottom: 5pt;
+  font-size: 9pt;
+  break-inside: avoid;
+}
+.pp-closing {
+  margin-top: 16pt !important;
+  padding-top: 8pt;
+  border-top: 1px solid var(--pp-line);
+  color: var(--pp-muted);
+}
+
+html:has(.pp),
+body:has(.pp) {
+  background: #ffffff;
+}
+
+.pp-award { padding-block: 8pt; border-bottom: 1px solid var(--pp-line); break-inside: avoid; }
+.pp-awards h2, .pp-awards h3 { break-after: avoid; }
+.pp-credential { font-family: monospace; font-size: 7.5pt; overflow-wrap: anywhere; }
+.pp-awards .pp-list li { font-size: 8pt; margin-bottom: 4pt; }
+.pp-certifications .pp-list li { font-size: 8pt; margin-bottom: 3pt; line-height: 1.35; }
+.pp-certifications .pp-credential { font-size: 7pt; }

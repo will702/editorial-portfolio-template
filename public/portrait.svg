@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 560" fill="none">
+  <rect width="480" height="560" fill="#eee8e0"/>
+  <rect x="24" y="24" width="432" height="512" rx="16" fill="#fffdf9" stroke="#ded5d9" stroke-width="2"/>
+  <circle cx="240" cy="215" r="78" fill="#efe4f1" stroke="#654771" stroke-width="2.5"/>
+  <path d="M112 436c14-78 66-120 128-120s114 42 128 120" fill="#efe4f1" stroke="#654771" stroke-width="2.5" stroke-linecap="round"/>
+  <text x="240" y="226" text-anchor="middle" font-family="Georgia, serif" font-size="38" fill="#654771">AR</text>
+  <text x="240" y="492" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="15" fill="#5e525d">Replace public/portrait.svg with your photo</text>
+</svg>

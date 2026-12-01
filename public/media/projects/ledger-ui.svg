@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" fill="none">
+  <rect width="1200" height="750" fill="#eee8e0"/>
+  <rect x="48" y="48" width="1104" height="654" rx="18" fill="#fffdf9" stroke="#ded5d9" stroke-width="2"/>
+  <text x="96" y="124" font-family="Georgia, serif" font-size="34" fill="#241e23">Ledger UI</text>
+  <text x="96" y="156" font-family="-apple-system, sans-serif" font-size="17" fill="#5e525d">Multi-currency treasury &amp; automated close</text>
+  <rect x="96" y="196" width="312" height="128" rx="14" fill="#f8f5ef" stroke="#ded5d9"/>
+  <text x="122" y="236" font-family="-apple-system, sans-serif" font-size="14" fill="#685d66">NET RUNWAY</text>
+  <text x="122" y="288" font-family="Georgia, serif" font-size="40" fill="#275943">24.6 mo</text>
+  <rect x="436" y="196" width="312" height="128" rx="14" fill="#f8f5ef" stroke="#ded5d9"/>
+  <text x="462" y="236" font-family="-apple-system, sans-serif" font-size="14" fill="#685d66">RECONCILED</text>
+  <text x="462" y="288" font-family="Georgia, serif" font-size="40" fill="#241e23">100%</text>
+  <rect x="776" y="196" width="328" height="128" rx="14" fill="#f8f5ef" stroke="#ded5d9"/>
+  <text x="802" y="236" font-family="-apple-system, sans-serif" font-size="14" fill="#685d66">ACTIVE CURRENCIES</text>
+  <text x="802" y="288" font-family="Georgia, serif" font-size="40" fill="#241e23">USD · EUR · SGD</text>
+  <path d="M96 588 C260 540, 380 480, 560 455 C740 430, 880 390, 1104 358" stroke="#275943" stroke-width="5" stroke-linecap="round"/>
+  <path d="M96 588 C260 540, 380 480, 560 455 C740 430, 880 390, 1104 358 L1104 636 L96 636 Z" fill="#275943" fill-opacity="0.1"/>
+</svg>

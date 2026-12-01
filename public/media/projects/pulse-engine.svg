@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" fill="none">
+  <rect width="1200" height="750" fill="#19161b"/>
+  <rect x="44" y="44" width="1112" height="662" rx="18" fill="#211d22" stroke="#493f49" stroke-width="2"/>
+  <circle cx="84" cy="84" r="7" fill="#796b7a"/>
+  <circle cx="108" cy="84" r="7" fill="#796b7a"/>
+  <circle cx="132" cy="84" r="7" fill="#796b7a"/>
+  <rect x="180" y="70" width="420" height="28" rx="8" fill="#2b252d" stroke="#493f49"/>
+  <text x="200" y="89" font-family="ui-monospace, monospace" font-size="14" fill="#d0c2cd">service:checkout level:error p99&gt;15ms</text>
+  <rect x="84" y="138" width="1032" height="1" fill="#493f49"/>
+  <rect x="84" y="176" width="220" height="96" rx="12" fill="#2b252d" stroke="#493f49"/>
+  <text x="108" y="214" font-family="ui-monospace, monospace" font-size="14" fill="#baadb9">MEDIAN QUERY</text>
+  <text x="108" y="250" font-family="Georgia, serif" font-size="34" fill="#e2c6eb">18 ms</text>
+  <rect x="328" y="176" width="220" height="96" rx="12" fill="#2b252d" stroke="#493f49"/>
+  <text x="352" y="214" font-family="ui-monospace, monospace" font-size="14" fill="#baadb9">INDEXED LINES</text>
+  <text x="352" y="250" font-family="Georgia, serif" font-size="34" fill="#f8f0e9">2.04M</text>
+  <rect x="572" y="176" width="544" height="96" rx="12" fill="#2b252d" stroke="#493f49"/>
+  <rect x="604" y="228" width="24" height="24" rx="4" fill="#654771"/>
+  <rect x="640" y="212" width="24" height="40" rx="4" fill="#654771"/>
+  <rect x="676" y="198" width="24" height="54" rx="4" fill="#e2c6eb"/>
+  <rect x="712" y="218" width="24" height="34" rx="4" fill="#654771"/>
+  <rect x="748" y="204" width="24" height="48" rx="4" fill="#e2c6eb"/>
+  <rect x="784" y="224" width="24" height="28" rx="4" fill="#654771"/>
+  <rect x="820" y="192" width="24" height="60" rx="4" fill="#e2c6eb"/>
+  <rect x="856" y="214" width="24" height="38" rx="4" fill="#654771"/>
+  <rect x="892" y="202" width="24" height="50" rx="4" fill="#e2c6eb"/>
+  <rect x="928" y="220" width="24" height="32" rx="4" fill="#654771"/>
+  <rect x="964" y="208" width="24" height="44" rx="4" fill="#654771"/>
+  <rect x="1000" y="226" width="24" height="26" rx="4" fill="#654771"/>
+  <rect x="84" y="308" width="1032" height="352" rx="12" fill="#19161b" stroke="#493f49"/>
+  <text x="112" y="362" font-family="ui-monospace, monospace" font-size="16" fill="#a0d8b2">14:22:01.042  INFO   worker.pool   hydrated 128 shards in 4.2ms</text>
+  <text x="112" y="406" font-family="ui-monospace, monospace" font-size="16" fill="#e2c6eb">14:22:01.059  TRACE  query.exec    columnar scan matched 412 rows</text>
+  <text x="112" y="450" font-family="ui-monospace, monospace" font-size="16" fill="#d0c2cd">14:22:01.071  INFO   wasm.bridge   streamed batch #01 to viewport</text>
+  <text x="112" y="494" font-family="ui-monospace, monospace" font-size="16" fill="#f0b29b">14:22:01.084  WARN   checkout.api  upstream latency spike (42.8ms)</text>
+  <text x="112" y="538" font-family="ui-monospace, monospace" font-size="16" fill="#d0c2cd">14:22:01.102  INFO   query.exec    completed full timeline in 18.0ms</text>
+  <text x="112" y="618" font-family="Georgia, serif" font-size="22" fill="#baadb9">Pulse Engine — Local Log &amp; Trace Explorer</text>
+</svg>
